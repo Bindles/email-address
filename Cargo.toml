@@ -1,0 +1,16 @@
+[package]
+name = "email-address"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Strict email address parsing and normalization shaped like the email_address gem: mailbox, tag, domain, canonical form, redaction and provider detection."
+repository = "https://github.com/Bindles/email-address"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/email-address"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+thiserror = { version = "2" }
